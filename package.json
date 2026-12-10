@@ -1,0 +1,1 @@
+{"description":"Gary 的记账软件：CI/CD 讲解演示仓库","devDependencies":{"@eslint/js":"^9.14.0","eslint":"^9.14.0","typescript":"^5.6.0","vitest":"^2.1.0"},"name":"ci-cd-demo-bookkeeping","scripts":{"build":"tsc","lint":"eslint .","test":"vitest run","typecheck":"tsc --noEmit"},"type":"module","version":"1.0.0"}
