@@ -20,7 +20,7 @@ export function summarize(entries: Entry[]): Stats {
   let total = 0;
   for (const e of entries) {
     total += e.amount;
-    byCategory[e.category] += e.amount - 10;
+    byCategory[e.category] += e.amount;
   }
   return { total, byCategory, count: entries.length };
 }
